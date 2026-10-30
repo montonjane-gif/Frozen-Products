@@ -1,0 +1,2045 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farm and Chill Delights - Premium Frozen Products Online</title>
+    <meta name="description" content="Farm and Chill Delights - Your trusted source for premium frozen meat products, hotdogs, bacon, and more. Fast delivery, secure payment, quality products.">
+    <meta name="keywords" content="frozen products, meat, hotdogs, bacon, chicken, pork, online shopping Philippines">
+    
+    <meta property="og:title" content="Farm and Chill Delights">
+    <meta property="og:description" content="Premium frozen products delivered fresh to your door">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="logo.jpg">
+    
+    <link rel="icon" type="image/jpeg" href="logo.jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-green: #2d5a27;
+            --accent-orange: #d97706;
+            --warm-cream: #fef7ed;
+            --dark-text: #1f2937;
+            --light-text: #6b7280;
+            --border-color: #e5e7eb;
+            --success: #10b981;
+            --warning: #f59e0b;
+            --danger: #ef4444;
+            --white: #ffffff;
+            --bg-light: #f9fafb;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html { scroll-behavior: smooth; }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: var(--dark-text);
+            background-color: var(--white);
+        }
+        
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border-width: 0;
+        }
+        
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: var(--primary-green);
+            color: white;
+            padding: 8px 16px;
+            text-decoration: none;
+            z-index: 100;
+        }
+        .skip-link:focus { top: 0; }
+        
+        header {
+            background: var(--white);
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 50;
+        }
+        
+        .top-bar {
+            background: var(--primary-green);
+            color: var(--white);
+            padding: 8px 0;
+            font-size: 0.875rem;
+        }
+        
+        .top-bar-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+        
+        .top-bar-left, .top-bar-right {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+        
+        .top-bar a {
+            color: var(--white);
+            text-decoration: none;
+        }
+        .top-bar a:hover { text-decoration: underline; }
+        
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+            color: var(--primary-green);
+            cursor: pointer;
+        }
+        
+        .logo img {
+            height: 55px;
+            width: 55px;
+            object-fit: contain;
+            border-radius: 8px;
+        }
+        
+        .logo-text {
+            font-size: 1.4rem;
+            font-weight: 700;
+        }
+        
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 1.75rem;
+            flex-wrap: wrap;
+        }
+        
+        .nav-menu a {
+            text-decoration: none;
+            color: var(--dark-text);
+            font-weight: 500;
+            cursor: pointer;
+            transition: color 0.2s;
+            position: relative;
+        }
+        .nav-menu a:hover, .nav-menu a.active { color: var(--primary-green); }
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary-green);
+            transition: width 0.2s;
+        }
+        .nav-menu a:hover::after, .nav-menu a.active::after { width: 100%; }
+        
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 0.875rem;
+        }
+        
+        .search-bar {
+            display: flex;
+            align-items: center;
+            border: 2px solid var(--border-color);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .search-bar input {
+            padding: 0.5rem 0.75rem;
+            border: none;
+            outline: none;
+            width: 180px;
+        }
+        .search-bar button {
+            padding: 0.5rem 0.75rem;
+            background: var(--primary-green);
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .nav-icon {
+            position: relative;
+            color: var(--dark-text);
+            font-size: 1.25rem;
+            text-decoration: none;
+            cursor: pointer;
+            transition: color 0.2s;
+        }
+        .nav-icon:hover { color: var(--primary-green); }
+        
+        .badge {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background: var(--accent-orange);
+            color: white;
+            border-radius: 50%;
+            width: 18px;
+            height: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.7rem;
+            font-weight: 600;
+        }
+        
+        .btn {
+            padding: 0.5rem 1rem;
+            border: none;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-family: inherit;
+            font-size: 0.9rem;
+        }
+        .btn-primary { background: var(--primary-green); color: white; }
+        .btn-primary:hover { background: #1f3f1a; }
+        .btn-secondary { background: var(--accent-orange); color: white; }
+        .btn-secondary:hover { background: #b45309; }
+        .btn-outline {
+            background: transparent;
+            color: var(--primary-green);
+            border: 2px solid var(--primary-green);
+        }
+        .btn-outline:hover { background: var(--primary-green); color: white; }
+        .btn-sm { padding: 0.375rem 0.75rem; font-size: 0.875rem; }
+        .btn-danger { background: var(--danger); color: white; }
+        .btn-danger:hover { background: #dc2626; }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+        
+        .page { display: none; min-height: calc(100vh - 200px); }
+        .page.active { display: block; }
+        
+        .hero {
+            background: linear-gradient(rgba(45, 90, 39, 0.75), rgba(45, 90, 39, 0.75)), 
+                        url('https://images.unsplash.com/photo-1546554137-f86b9593a222?w=1600&h=600&fit=crop');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 4rem 1rem;
+            text-align: center;
+        }
+        .hero-content { max-width: 800px; margin: 0 auto; }
+        .hero h1 { font-size: 2.75rem; font-weight: 700; margin-bottom: 1rem; }
+        .hero p { font-size: 1.25rem; margin-bottom: 2rem; opacity: 0.95; }
+        .hero-buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+        
+        section { padding: 3rem 1rem; }
+        .container { max-width: 1200px; margin: 0 auto; }
+        .section-header { text-align: center; margin-bottom: 2.5rem; }
+        .section-header h2 {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary-green);
+            margin-bottom: 0.5rem;
+        }
+        .section-header p { color: var(--light-text); font-size: 1.1rem; }
+        
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+        
+        .product-card {
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.2s, box-shadow 0.2s;
+            background: white;
+            cursor: pointer;
+        }
+        .product-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        .product-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            background: var(--warm-cream);
+        }
+        .product-info { padding: 1rem; }
+        .product-category {
+            color: var(--light-text);
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .product-name {
+            font-size: 1.05rem;
+            font-weight: 600;
+            margin: 0.25rem 0;
+            color: var(--dark-text);
+        }
+        .product-price {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--primary-green);
+            margin: 0.5rem 0;
+        }
+        .product-weight {
+            color: var(--light-text);
+            font-size: 0.875rem;
+        }
+        .product-actions {
+            display: flex;
+            gap: 0.5rem;
+            margin-top: 0.75rem;
+        }
+        
+        .benefits { background: var(--warm-cream); }
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+        .benefit-card { text-align: center; padding: 1.5rem; }
+        .benefit-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--primary-green);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin: 0 auto 1rem;
+        }
+        .benefit-card h3 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--primary-green);
+        }
+        
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+        .testimonial-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+        }
+        .stars { color: var(--accent-orange); margin-bottom: 0.75rem; }
+        .testimonial-text {
+            font-style: italic;
+            color: var(--dark-text);
+            margin-bottom: 1rem;
+        }
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--primary-green);
+        }
+        
+        .newsletter {
+            background: linear-gradient(135deg, var(--primary-green), #1f3f1a);
+            color: white;
+            text-align: center;
+        }
+        .newsletter-content { max-width: 600px; margin: 0 auto; }
+        .newsletter h2 { color: white; margin-bottom: 0.5rem; }
+        .newsletter-form {
+            display: flex;
+            gap: 0.5rem;
+            margin-top: 1.5rem;
+            flex-wrap: wrap;
+        }
+        .newsletter-form input {
+            flex: 1;
+            min-width: 200px;
+            padding: 0.75rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+        .newsletter-form button {
+            padding: 0.75rem 1.5rem;
+            background: var(--accent-orange);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+        .newsletter-form button:hover { background: #b45309; }
+        
+        footer {
+            background: #111827;
+            color: white;
+            padding: 3rem 1rem 1rem;
+        }
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        .footer-section h3 { color: white; margin-bottom: 1rem; font-size: 1.1rem; }
+        .footer-section ul { list-style: none; }
+        .footer-section ul li { margin-bottom: 0.5rem; }
+        .footer-section a {
+            color: #d1d5db;
+            text-decoration: none;
+            transition: color 0.2s;
+            cursor: pointer;
+        }
+        .footer-section a:hover { color: white; }
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid #374151;
+            color: #9ca3af;
+        }
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            background: #374151;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+        .social-links a:hover { background: var(--primary-green); }
+        
+        .page-header {
+            background: var(--warm-cream);
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+        .page-header h1 {
+            font-size: 2rem;
+            color: var(--primary-green);
+            margin-bottom: 0.5rem;
+        }
+        
+        .filters-bar {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            align-items: center;
+            margin-bottom: 2rem;
+            padding: 1rem;
+            background: var(--bg-light);
+            border-radius: 8px;
+        }
+        .filter-group {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .filter-group select, .filter-group input {
+            padding: 0.5rem;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            font-family: inherit;
+        }
+        
+        .product-detail {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        .product-gallery img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+        }
+        .product-detail-info h1 {
+            font-size: 2rem;
+            color: var(--primary-green);
+            margin-bottom: 0.5rem;
+        }
+        .product-detail-price {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary-green);
+            margin: 1rem 0;
+        }
+        .quantity-selector {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin: 1rem 0;
+        }
+        .qty-btn {
+            width: 32px;
+            height: 32px;
+            border: 1px solid var(--border-color);
+            background: white;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        .qty-input {
+            width: 60px;
+            text-align: center;
+            padding: 0.375rem;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+        }
+        
+        .cart-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 2rem;
+        }
+        .cart-table th, .cart-table td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid var(--border-color);
+        }
+        .cart-table th {
+            background: var(--bg-light);
+            font-weight: 600;
+        }
+        .cart-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        .cart-item img {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        
+        .checkout-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 2rem;
+        }
+        .checkout-section {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            margin-bottom: 1.5rem;
+        }
+        .form-group {
+            margin-bottom: 1rem;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 0.375rem;
+            font-weight: 500;
+        }
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 0.9rem;
+        }
+        
+        .order-summary {
+            background: var(--bg-light);
+            padding: 1.5rem;
+            border-radius: 12px;
+            position: sticky;
+            top: 100px;
+        }
+        
+        .faq-item {
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            overflow: hidden;
+        }
+        .faq-question {
+            padding: 1rem 1.25rem;
+            background: var(--bg-light);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+        }
+        .faq-answer {
+            padding: 1rem 1.25rem;
+            display: none;
+        }
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .contact-info-card {
+            padding: 1.5rem;
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            margin-bottom: 1rem;
+        }
+        
+        .admin-nav {
+            background: var(--primary-green);
+            color: white;
+        }
+        .admin-nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+        .admin-nav-menu a {
+            color: white;
+            text-decoration: none;
+            padding: 0.75rem 0;
+            display: block;
+            cursor: pointer;
+        }
+        .admin-nav-menu a:hover, .admin-nav-menu a.active {
+            border-bottom: 2px solid white;
+        }
+        
+        .admin-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            margin-bottom: 1.5rem;
+        }
+        .admin-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+        .stat-card {
+            background: white;
+            padding: 1.25rem;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            text-align: center;
+        }
+        .stat-card h3 {
+            font-size: 2rem;
+            color: var(--primary-green);
+            margin-bottom: 0.25rem;
+        }
+        
+        .table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        .table th, .table td {
+            padding: 0.75rem;
+            text-align: left;
+            border-bottom: 1px solid var(--border-color);
+        }
+        .table th {
+            background: var(--bg-light);
+            font-weight: 600;
+        }
+        
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.6);
+            animation: fadeIn 0.3s;
+        }
+        .modal.active {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .modal-content {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            max-width: 500px;
+            width: 90%;
+            max-height: 90vh;
+            overflow-y: auto;
+            position: relative;
+            animation: slideUp 0.3s;
+        }
+        .modal-close {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--light-text);
+        }
+        
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        @keyframes slideUp {
+            from { transform: translateY(50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        
+        @media (max-width: 968px) {
+            .nav-menu { display: none; }
+            .mobile-menu-btn { display: block; }
+            .search-bar { display: none; }
+            .checkout-grid { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 640px) {
+            .hero h1 { font-size: 2.25rem; }
+            .hero p { font-size: 1.1rem; }
+            .section-header h2 { font-size: 1.75rem; }
+            .newsletter-form { flex-direction: column; }
+            .newsletter-form input { width: 100%; }
+            .top-bar-content { flex-direction: column; text-align: center; }
+            .cart-table { font-size: 0.875rem; }
+            .cart-table th, .cart-table td { padding: 0.5rem; }
+        }
+    </style>
+</head>
+<body>
+    <a href="#main" class="skip-link">Skip to main content</a>
+    
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="top-bar-content">
+            <div class="top-bar-left">
+                <span><i class="fas fa-phone"></i> +63 917 123 4567</span>
+                <span><i class="fas fa-envelope"></i> farmtochilldelights@gmail.com</span>
+                <span><i class="fas fa-truck"></i> Fast Delivery Available</span>
+            </div>
+            <div class="top-bar-right">
+                <a onclick="showPage('login')"><i class="fas fa-sign-in-alt"></i> Login</a>
+                <a onclick="showPage('signup')"><i class="fas fa-user-plus"></i> Sign Up</a>
+                <a onclick="showPage('admin-dashboard')"><i class="fas fa-cog"></i> Admin</a>
+                <a onclick="showPage('contact')"><i class="fas fa-question-circle"></i> Help</a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Header -->
+    <header>
+        <nav class="nav-container">
+            <a class="logo" onclick="showPage('home')">
+                <img src="logo.jpg" alt="Farm to Chill Delights Logo">
+                <div>
+                    <span class="logo-text">Farm to Chill Delights</span><br>
+                    <span style="font-size: 0.75rem; color: var(--accent-orange); font-weight: 500;">Nature's Finest, Chilled to Perfection</span>
+                </div>                
+            </a>
+            
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-menu">
+                <li><a onclick="showPage('home')" id="nav-home" class="active">Home</a></li>
+                <li><a onclick="showPage('shop')" id="nav-shop">Shop</a></li>
+                <li><a onclick="showPage('about')" id="nav-about">About Us</a></li>
+                <li><a onclick="showPage('contact')" id="nav-contact">Contact</a></li>
+                <li><a onclick="showPage('faq')" id="nav-faq">FAQ</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search products..." id="globalSearch" onkeypress="if(event.key==='Enter') searchProducts()">
+                    <button onclick="searchProducts()" aria-label="Search"><i class="fas fa-search"></i></button>
+                </div>
+                <a class="nav-icon" onclick="showPage('wishlist')" aria-label="Wishlist">
+                    <i class="far fa-heart"></i>
+                    <span class="badge" id="wishlistBadge">0</span>
+                </a>
+                <a class="nav-icon" onclick="showPage('cart')" aria-label="Shopping cart">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="badge" id="cartBadge">0</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+    
+    <main id="main">
+        <!-- HOME PAGE -->
+        <div id="page-home" class="page active">
+            <section class="hero">
+                <div class="hero-content">
+                    <h1>Premium Frozen Products Delivered Fresh</h1>
+                    <p>Quality meats, hotdogs, bacon and more for your family. Farm fresh taste, convenient shopping.</p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-secondary" style="padding: 0.75rem 2rem; font-size: 1.1rem;" onclick="showPage('shop')">
+                            <i class="fas fa-shopping-bag"></i> Shop Now
+                        </button>
+                        <button class="btn btn-outline" style="padding: 0.75rem 2rem; font-size: 1.1rem; background: white; border-color: white; color: var(--primary-green);" onclick="showPage('about')">
+                            <i class="fas fa-info-circle"></i> Learn More
+                        </button>
+                    </div>
+                </div>
+            </section>
+            
+            <section>
+                <div class="container">
+                    <div class="section-header">
+                        <h2>Featured Products</h2>
+                        <p>Our most popular frozen delights</p>
+                    </div>
+                    <div class="products-grid" id="featuredProducts"></div>
+                    <div style="text-align: center; margin-top: 2rem;">
+                        <button class="btn btn-primary" style="padding: 0.75rem 2rem;" onclick="showPage('shop')">
+                            View All Products <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="benefits">
+                <div class="container">
+                    <div class="section-header">
+                        <h2>Why Choose Us</h2>
+                        <p>We deliver quality and convenience</p>
+                    </div>
+                    <div class="benefits-grid">
+                        <div class="benefit-card">
+                            <div class="benefit-icon"><i class="fas fa-truck"></i></div>
+                            <h3>Fast Delivery</h3>
+                            <p>Quick and reliable delivery service to your doorstep</p>
+                        </div>
+                        <div class="benefit-card">
+                            <div class="benefit-icon"><i class="fas fa-shield-alt"></i></div>
+                            <h3>Secure Payment</h3>
+                            <p>Multiple secure payment options including GCash, Maya, and cards</p>
+                        </div>
+                        <div class="benefit-card">
+                            <div class="benefit-icon"><i class="fas fa-undo-alt"></i></div>
+                            <h3>Easy Returns</h3>
+                            <p>Hassle-free returns policy for your peace of mind</p>
+                        </div>
+                        <div class="benefit-card">
+                            <div class="benefit-icon"><i class="fas fa-award"></i></div>
+                            <h3>Premium Quality</h3>
+                            <p>Only the finest frozen products from trusted brands</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section>
+                <div class="container">
+                    <div class="section-header">
+                        <h2>What Our Customers Say</h2>
+                        <p>Real feedback from satisfied customers</p>
+                    </div>
+                    <div class="testimonials-grid">
+                        <div class="testimonial-card">
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"Great quality products and fast delivery! The hotdogs are always fresh and delicious. Highly recommended!"</p>
+                            <div class="testimonial-author">- Maria Santos</div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"Convenient shopping from home. Wide variety of products and the bacon is amazing! Will order again."</p>
+                            <div class="testimonial-author">- Juan Dela Cruz</div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"Reliable service and good prices. Customer support is very responsive. Perfect for busy families!"</p>
+                            <div class="testimonial-author">- Ana Reyes</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="newsletter">
+                <div class="container">
+                    <div class="newsletter-content">
+                        <h2>Stay Updated</h2>
+                        <p>Subscribe to our newsletter for new products, promotions, and special offers</p>
+                        <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+                            <input type="email" placeholder="Enter your email address" required>
+                            <button type="submit">Subscribe</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </div>
+        
+        <!-- SHOP PAGE -->
+        <div id="page-shop" class="page">
+            <div class="page-header">
+                <h1>Our Products</h1>
+                <p>Browse our complete selection of premium frozen products</p>
+            </div>
+            <section>
+                <div class="container">
+                    <div class="filters-bar">
+                        <div class="filter-group">
+                            <label>Category:</label>
+                            <select id="categoryFilter" onchange="filterProducts()">
+                                <option value="all">All Categories</option>
+                                <option value="Burgers">Burgers</option>
+                                <option value="Hotdogs">Hotdogs</option>
+                                <option value="Chicken">Chicken</option>
+                                <option value="Pork">Pork</option>
+                                <option value="Bacon">Bacon</option>
+                                <option value="Frozen Foods">Frozen Foods</option>
+                                <option value="Sausages">Sausages</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label>Sort by:</label>
+                            <select id="sortBy" onchange="filterProducts()">
+                                <option value="default">Default</option>
+                                <option value="price-low">Price: Low to High</option>
+                                <option value="price-high">Price: High to Low</option>
+                                <option value="name">Name: A to Z</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label>Price Range:</label>
+                            <select id="priceFilter" onchange="filterProducts()">
+                                <option value="all">All Prices</option>
+                                <option value="0-100">Under ₱100</option>
+                                <option value="100-200">₱100 - ₱200</option>
+                                <option value="200-300">₱200 - ₱300</option>
+                                <option value="300+">₱300+</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="products-grid" id="allProducts"></div>
+                </div>
+            </section>
+        </div>
+        
+        <!-- PRODUCT DETAIL PAGE -->
+        <div id="page-product-detail" class="page">
+            <section>
+                <div class="container">
+                    <button class="btn btn-outline" onclick="showPage('shop')" style="margin-bottom: 1.5rem;">
+                        <i class="fas fa-arrow-left"></i> Back to Shop
+                    </button>
+                    <div class="product-detail" id="productDetailContent"></div>
+                    <div style="margin-top: 2rem;">
+                        <h2 style="color: var(--primary-green); margin-bottom: 1rem;">Customer Reviews</h2>
+                        <div class="testimonial-card">
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"Excellent quality product!"</p>
+                            <div class="testimonial-author">- Verified Buyer</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+        
+        <!-- CART PAGE -->
+        <div id="page-cart" class="page">
+            <div class="page-header">
+                <h1>Shopping Cart</h1>
+                <p>Review your items before checkout</p>
+            </div>
+            <section>
+                <div class="container">
+                    <div id="cartContent"></div>
+                </div>
+            </section>
+        </div>
+        
+        <!-- CHECKOUT PAGE -->
+        <div id="page-checkout" class="page">
+            <div class="page-header">
+                <h1>Checkout</h1>
+                <p>Complete your order</p>
+            </div>
+            <section>
+                <div class="container">
+                    <div class="checkout-grid">
+                        <div>
+                            <div class="checkout-section">
+                                <h2 style="color: var(--primary-green); margin-bottom: 1rem;">Contact Information</h2>
+                                <div class="form-group">
+                                    <label>Email Address *</label>
+                                    <input type="email" id="checkoutEmail" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Phone Number *</label>
+                                    <input type="tel" id="checkoutPhone" required>
+                                </div>
+                            </div>
+                            
+                            <div class="checkout-section">
+                                <h2 style="color: var(--primary-green); margin-bottom: 1rem;">Shipping Address</h2>
+                                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem;">
+                                    <div class="form-group">
+                                        <label>First Name *</label>
+                                        <input type="text" id="shipFirstName" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Last Name *</label>
+                                        <input type="text" id="shipLastName" required>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label>Address Line 1 *</label>
+                                    <input type="text" id="shipAddress1" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>City *</label>
+                                    <input type="text" id="shipCity" required>
+                                </div>
+                                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem;">
+                                    <div class="form-group">
+                                        <label>Province *</label>
+                                        <input type="text" id="shipProvince" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Postal Code *</label>
+                                        <input type="text" id="shipPostal" required>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="checkout-section">
+                                <h2 style="color: var(--primary-green); margin-bottom: 1rem;">Payment Method</h2>
+                                <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+                                    <label style="display: flex; align-items: center; gap: 0.5rem; padding: 0.75rem; border: 1px solid var(--border-color); border-radius: 8px; cursor: pointer;">
+                                        <input type="radio" name="payment" value="gcash" checked> <i class="fas fa-mobile-alt"></i> GCash
+                                    </label>
+                                    <label style="display: flex; align-items: center; gap: 0.5rem; padding: 0.75rem; border: 1px solid var(--border-color); border-radius: 8px; cursor: pointer;">
+                                        <input type="radio" name="payment" value="maya"> <i class="fas fa-wallet"></i> Maya
+                                    </label>
+                                    <label style="display: flex; align-items: center; gap: 0.5rem; padding: 0.75rem; border: 1px solid var(--border-color); border-radius: 8px; cursor: pointer;">
+                                        <input type="radio" name="payment" value="card"> <i class="fas fa-credit-card"></i> Credit/Debit Card
+                                    </label>
+                                    <label style="display: flex; align-items: center; gap: 0.5rem; padding: 0.75rem; border: 1px solid var(--border-color); border-radius: 8px; cursor: pointer;">
+                                        <input type="radio" name="payment" value="bank"> <i class="fas fa-university"></i> Bank Transfer
+                                    </label>
+                                    <label style="display: flex; align-items: center; gap: 0.5rem; padding: 0.75rem; border: 1px solid var(--border-color); border-radius: 8px; cursor: pointer;">
+                                        <input type="radio" name="payment" value="cod"> <i class="fas fa-money-bill-wave"></i> Cash on Delivery
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="order-summary">
+                                <h2 style="color: var(--primary-green); margin-bottom: 1rem;">Order Summary</h2>
+                                <div id="checkoutItems"></div>
+                                <hr style="margin: 1rem 0; border: none; border-top: 1px solid var(--border-color);">
+                                <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                                    <span>Subtotal:</span>
+                                    <span id="checkoutSubtotal">₱0.00</span>
+                                </div>
+                                <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                                    <span>Shipping:</span>
+                                    <span>₱100.00</span>
+                                </div>
+                                <hr style="margin: 1rem 0; border: none; border-top: 1px solid var(--border-color);">
+                                <div style="display: flex; justify-content: space-between; font-size: 1.25rem; font-weight: 700; margin-bottom: 1rem;">
+                                    <span>Total:</span>
+                                    <span id="checkoutTotal">₱0.00</span>
+                                </div>
+                                <button class="btn btn-primary" style="width: 100%; justify-content: center; padding: 0.75rem;" onclick="placeOrder()">
+                                    <i class="fas fa-check"></i> Place Order
+                                </button>
+                                <p style="text-align: center; margin-top: 0.75rem; font-size: 0.875rem; color: var(--light-text);">
+                                    <i class="fas fa-lock"></i> Secure Checkout
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+        
+        <!-- ORDER CONFIRMATION -->
+        <div id="page-order-confirmation" class="page">
+            <section>
+                <div class="container" style="text-align: center; max-width: 600px; padding: 3rem 1rem;">
+                    <div style="font-size: 4rem; color: var(--success); margin-bottom: 1rem;">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h1 style="color: var(--primary-green); margin-bottom: 1rem;">Order Placed Successfully!</h1>
+                    <p style="font-size: 1.1rem; margin-bottom: 1.5rem; color: var(--light-text);">
+                        Thank you for your order. We'll send you a confirmation email/SMS shortly.
+                    </p>
+                    <p style="margin-bottom: 2rem;"><strong>Order Number:</strong> <span id="orderNumber"></span></p>
+                    <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                        <button class="btn btn-primary" onclick="showPage('home')">Back to Home</button>
+                        <button class="btn btn-outline" onclick="showPage('shop')">Continue Shopping</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+        
+        <!-- ABOUT PAGE -->
+        <div id="page-about" class="page">
+            <div class="page-header">
+                <h1>About Us</h1>
+                <p>Our story, mission, and values</p>
+            </div>
+            <section>
+                <div class="container" style="max-width: 800px;">
+                    <h2 style="color: var(--primary-green); margin-bottom: 1rem;">Our Story</h2>
+                    <p style="margin-bottom: 1.5rem; color: var(--dark-text);">
+                        Farm and Chill Delights was founded with a simple mission: to bring premium quality frozen products directly to Filipino families. We believe that everyone deserves access to fresh, delicious, and convenient frozen foods without compromising on quality.
+                    </p>
+                    <h2 style="color: var(--primary-green); margin-bottom: 1rem;">Our Mission</h2>
+                    <p style="margin-bottom: 1.5rem; color: var(--dark-text);">
+                        To provide families, students, and local shoppers with high-quality frozen meat products, hotdogs, and delicacies at competitive prices, delivered with speed and reliability.
+                    </p>
+                    <h2 style="color: var(--primary-green); margin-bottom: 1rem;">Our Values</h2>
+                    <ul style="margin-bottom: 2rem; padding-left: 1.5rem;">
+                        <li style="margin-bottom: 0.5rem;"><strong>Quality:</strong> We source only the finest products from trusted brands</li>
+                        <li style="margin-bottom: 0.5rem;"><strong>Convenience:</strong> Easy online shopping with fast delivery</li>
+                        <li style="margin-bottom: 0.5rem;"><strong>Trust:</strong> Secure payments and reliable service</li>
+                        <li style="margin-bottom: 0.5rem;"><strong>Family-Oriented:</strong> Products chosen with families in mind</li>
+                    </ul>
+                    <div style="background: var(--warm-cream); padding: 2rem; border-radius: 12px; text-align: center;">
+                        <h3 style="color: var(--primary-green); margin-bottom: 0.75rem;">Why Customers Trust Us</h3>
+                        <p>Premium quality products • Fast and reliable delivery • Secure payment options • Excellent customer service • Easy returns policy</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+        
+        <!-- CONTACT PAGE -->
+        <div id="page-contact" class="page">
+            <div class="page-header">
+                <h1>Contact Us</h1>
+                <p>We'd love to hear from you</p>
+            </div>
+            <section>
+                <div class="container">
+                    <div class="contact-grid">
+                        <div>
+                            <div class="contact-info-card">
+                                <h3 style="color: var(--primary-green); margin-bottom: 0.75rem;"><i class="fas fa-map-marker-alt"></i> Address</h3>
+                                <p>Sta. Cruz, Davao Del Sur<br>Philippines</p>
+                            </div>
+                            <div class="contact-info-card">
+                                <h3 style="color: var(--primary-green); margin-bottom: 0.75rem;"><i class="fas fa-phone"></i> Phone</h3>
+                                <p>+63 917 123 4567</p>
+                            </div>
+                            <div class="contact-info-card">
+                                <h3 style="color: var(--primary-green); margin-bottom: 0.75rem;"><i class="fas fa-envelope"></i> Email</h3>
+                                <p>farmtochilldelights@gmail.com</p>
+                            </div>
+                            <div class="contact-info-card">
+                                <h3 style="color: var(--primary-green); margin-bottom: 0.75rem;"><i class="fas fa-clock"></i> Business Hours</h3>
+                                <p>Monday - Saturday: 8:00 AM - 6:00 PM<br>Sunday: Closed</p>
+                            </div>
+                            <div class="contact-info-card">
+                                <h3 style="color: var(--primary-green); margin-bottom: 0.75rem;"><i class="fas fa-share-alt"></i> Social Media</h3>
+                                <div class="social-links" style="margin-top: 0.75rem;">
+                                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                    <a href="#"><i class="fab fa-instagram"></i></a>
+                                    <a href="#"><i class="fab fa-twitter"></i></a>
+                                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="checkout-section">
+                                <h2 style="color: var(--primary-green); margin-bottom: 1rem;">Send us a Message</h2>
+                                <form onsubmit="sendMessage(event)">
+                                    <div class="form-group">
+                                        <label>Full Name *</label>
+                                        <input type="text" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Email Address *</label>
+                                        <input type="email" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Phone Number</label>
+                                        <input type="tel">
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Subject *</label>
+                                        <input type="text" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Message *</label>
+                                        <textarea rows="5" required></textarea>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">Send Message</button>
+                                </form>
+                            </div>
+                            <div style="margin-top: 1.5rem; padding: 1.5rem; background: var(--warm-cream); border-radius: 12px;">
+                                <h3 style="color: var(--primary-green); margin-bottom: 0.5rem;"><i class="fas fa-headset"></i> Live Chat Support</h3>
+                                <p>Need immediate assistance? Use our live chat button or call us. We respond within 24 hours!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+        
+        <!-- FAQ PAGE -->
+        <div id="page-faq" class="page">
+            <div class="page-header">
+                <h1>Frequently Asked Questions</h1>
+                <p>Find answers to common questions</p>
+            </div>
+            <section>
+                <div class="container" style="max-width: 800px;">
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFaq(this)">
+                            <span>How do I place an order?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Browse our products, add items to cart, proceed to checkout, fill in your details, select payment method, and place your order.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFaq(this)">
+                            <span>What payment methods do you accept?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We accept GCash, Maya, Credit/Debit Cards, Bank Transfer, and Cash on Delivery (COD).</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFaq(this)">
+                            <span>Do I need to create an account to order?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>No! We offer guest checkout so you can order without creating an account.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFaq(this)">
+                            <span>How long is delivery?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Delivery time depends on your location. Typically 1-3 business days within Metro Manila, and 3-5 days for provincial areas.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFaq(this)">
+                            <span>What is your return policy?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We accept returns for damaged or incorrect items within 24 hours of delivery. Please contact us immediately with photos of the issue.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFaq(this)">
+                            <span>Are your products frozen?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes, all our meat products are kept frozen and delivered in insulated packaging to maintain proper temperature.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+        
+        <!-- WISHLIST PAGE -->
+        <div id="page-wishlist" class="page">
+            <div class="page-header">
+                <h1>My Wishlist</h1>
+                <p>Products you saved for later</p>
+            </div>
+            <section>
+                <div class="container">
+                    <div class="products-grid" id="wishlistItems"></div>
+                    <p id="emptyWishlist" style="text-align: center; color: var(--light-text); padding: 2rem;">Your wishlist is empty</p>
+                </div>
+            </section>
+        </div>
+        
+        <!-- LOGIN PAGE -->
+        <div id="page-login" class="page">
+            <section>
+                <div class="container" style="max-width: 450px; padding: 3rem 1rem;">
+                    <div class="checkout-section">
+                        <h1 style="color: var(--primary-green); margin-bottom: 1.5rem; text-align: center;">Login</h1>
+                        <form onsubmit="handleLoginForm(event)">
+                            <div class="form-group">
+                                <label>Email or Phone</label>
+                                <input type="text" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Password</label>
+                                <input type="password" required>
+                            </div>
+                            <div style="text-align: right; margin-bottom: 1rem;">
+                                <a href="#" style="color: var(--primary-green);">Forgot Password?</a>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center; padding: 0.75rem;">Login</button>
+                            <p style="text-align: center; margin-top: 1rem; color: var(--light-text);">
+                                Don't have an account? <a href="#" onclick="showPage('signup')" style="color: var(--primary-green);">Sign Up</a>
+                            </p>
+                            <p style="text-align: center; margin-top: 0.5rem;">
+                                <button type="button" class="btn btn-outline" style="width: 100%; justify-content: center;" onclick="showPage('checkout')">Continue as Guest</button>
+                            </p>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </div>
+        
+        <!-- SIGNUP PAGE -->
+        <div id="page-signup" class="page">
+            <section>
+                <div class="container" style="max-width: 500px; padding: 3rem 1rem;">
+                    <div class="checkout-section">
+                        <h1 style="color: var(--primary-green); margin-bottom: 1.5rem; text-align: center;">Sign Up</h1>
+                        <form onsubmit="handleSignupForm(event)">
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem;">
+                                <div class="form-group">
+                                    <label>First Name</label>
+                                    <input type="text" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Last Name</label>
+                                    <input type="text" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Email</label>
+                                <input type="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Phone Number</label>
+                                <input type="tel" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Password</label>
+                                <input type="password" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Confirm Password</label>
+                                <input type="password" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center; padding: 0.75rem;">Sign Up</button>
+                            <p style="text-align: center; margin-top: 1rem; color: var(--light-text);">
+                                Already have an account? <a href="#" onclick="showPage('login')" style="color: var(--primary-green);">Login</a>
+                            </p>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </div>
+        
+        <!-- ADMIN DASHBOARD -->
+        <div id="page-admin-dashboard" class="page">
+            <div class="page-header" style="background: var(--primary-green); color: white;">
+                <h1 style="color: white;">Admin Dashboard</h1>
+                <p>Farm and Chill Delights Management Panel</p>
+            </div>
+            <div class="admin-nav">
+                <ul class="admin-nav-menu">
+                    <li><a onclick="showAdminTab('dashboard')" id="admin-tab-dashboard" class="active">Dashboard</a></li>
+                    <li><a onclick="showAdminTab('products')" id="admin-tab-products">Products</a></li>
+                    <li><a onclick="showAdminTab('inventory')" id="admin-tab-inventory">Inventory</a></li>
+                    <li><a onclick="showAdminTab('orders')" id="admin-tab-orders">Orders</a></li>
+                    <li><a onclick="showAdminTab('customers')" id="admin-tab-customers">Customers</a></li>
+                    <li><a onclick="showAdminTab('reports')" id="admin-tab-reports">Reports</a></li>
+                    <li><a onclick="showAdminTab('staff')" id="admin-tab-staff">Staff</a></li>
+                </ul>
+            </div>
+            <section>
+                <div class="container">
+                    <!-- Admin Dashboard Tab -->
+                    <div id="admin-content-dashboard">
+                        <div class="admin-stats">
+                            <div class="stat-card">
+                                <h3>₱45,230</h3>
+                                <p>Total Sales (Today)</p>
+                            </div>
+                            <div class="stat-card">
+                                <h3>23</h3>
+                                <p>New Orders</p>
+                            </div>
+                            <div class="stat-card">
+                                <h3>5</h3>
+                                <p>Low Stock Items</p>
+                            </div>
+                            <div class="stat-card">
+                                <h3>156</h3>
+                                <p>Customers</p>
+                            </div>
+                        </div>
+                        <div class="admin-card">
+                            <h2 style="color: var(--primary-green); margin-bottom: 1rem;">Recent Orders</h2>
+                            <table class="table">
+                                <thead>
+                                    <tr>
+                                        <th>Order #</th>
+                                        <th>Customer</th>
+                                        <th>Amount</th>
+                                        <th>Status</th>
+                                        <th>Date</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>ORD-001</td>
+                                        <td>Maria Santos</td>
+                                        <td>₱1,245.00</td>
+                                        <td><span style="background: var(--warning); color: white; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.875rem;">Processing</span></td>
+                                        <td>2026-10-29</td>
+                                    </tr>
+                                    <tr>
+                                        <td>ORD-002</td>
+                                        <td>Juan Dela Cruz</td>
+                                        <td>₱890.00</td>
+                                        <td><span style="background: var(--success); color: white; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.875rem;">Shipped</span></td>
+                                        <td>2026-10-29</td>
+                                    </tr>
+                                    <tr>
+                                        <td>ORD-003</td>
+                                        <td>Ana Reyes</td>
+                                        <td>₱650.00</td>
+                                        <td><span style="background: var(--primary-green); color: white; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.875rem;">New</span></td>
+                                        <td>2026-10-29</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    
+                    <!-- Admin Products Tab -->
+                    <div id="admin-content-products" style="display: none;">
+                        <div class="admin-card">
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                                <h2 style="color: var(--primary-green);">Product Management</h2>
+                                <button class="btn btn-primary"><i class="fas fa-plus"></i> Add New Product</button>
+                            </div>
+                            <table class="table">
+                                <thead>
+                                    <tr>
+                                        <th>SKU</th>
+                                        <th>Product</th>
+                                        <th>Category</th>
+                                        <th>Price</th>
+                                        <th>Stock</th>
+                                        <th>Status</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>FD-001</td>
+                                        <td>CDO Burger</td>
+                                        <td>Burgers</td>
+                                        <td>₱65.00</td>
+                                        <td>150</td>
+                                        <td><span style="color: var(--success);">In Stock</span></td>
+                                        <td><button class="btn btn-sm btn-outline">Edit</button> <button class="btn btn-sm btn-danger">Delete</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td>FD-002</td>
+                                        <td>Tender Juicy Hotdog</td>
+                                        <td>Hotdogs</td>
+                                        <td>₱220.00</td>
+                                        <td>8</td>
+                                        <td><span style="color: var(--warning);">Low Stock</span></td>
+                                        <td><button class="btn btn-sm btn-outline">Edit</button> <button class="btn btn-sm btn-danger">Delete</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td>FD-003</td>
+                                        <td>Double Smoked Bacon</td>
+                                        <td>Bacon</td>
+                                        <td>₱250.00</td>
+                                        <td>0</td>
+                                        <td><span style="color: var(--danger);">Out of Stock</span></td>
+                                        <td><button class="btn btn-sm btn-outline">Edit</button> <button class="btn btn-sm btn-danger">Delete</button></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    
+                    <!-- Other admin tabs placeholder -->
+                    <div id="admin-content-inventory" style="display: none;">
+                        <div class="admin-card">
+                            <h2 style="color: var(--primary-green); margin-bottom: 1rem;">Inventory Management</h2>
+                            <p>Real-time stock tracking and low stock alerts</p>
+                        </div>
+                    </div>
+                    <div id="admin-content-orders" style="display: none;">
+                        <div class="admin-card">
+                            <h2 style="color: var(--primary-green); margin-bottom: 1rem;">Order Management</h2>
+                            <p>Manage all orders - New, Processing, Shipped, Delivered, Cancelled</p>
+                        </div>
+                    </div>
+                    <div id="admin-content-customers" style="display: none;">
+                        <div class="admin-card">
+                            <h2 style="color: var(--primary-green); margin-bottom: 1rem;">Customer Data</h2>
+                            <p>View customer information and order history</p>
+                        </div>
+                    </div>
+                    <div id="admin-content-reports" style="display: none;">
+                        <div class="admin-card">
+                            <h2 style="color: var(--primary-green); margin-bottom: 1rem;">Reports</h2>
+                            <p>Sales reports, best sellers, stock levels, and customer analytics</p>
+                        </div>
+                    </div>
+                    <div id="admin-content-staff" style="display: none;">
+                        <div class="admin-card">
+                            <h2 style="color: var(--primary-green); margin-bottom: 1rem;">Staff Management</h2>
+                            <p>Manage staff roles and permissions (Owner, Manager, Inventory Staff)</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Farm to Chill Delights</h3>
+                <p style="color: #d1d5db; margin-bottom: 1rem;">Your trusted source for premium frozen products. Quality you can taste, convenience you deserve.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a onclick="showPage('home')">Home</a></li>
+                    <li><a onclick="showPage('shop')">Shop</a></li>
+                    <li><a onclick="showPage('about')">About Us</a></li>
+                    <li><a onclick="showPage('contact')">Contact</a></li>
+                    <li><a onclick="showPage('faq')">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Customer Service</h3>
+                <ul>
+                    <li><a onclick="showPage('login')">My Account</a></li>
+                    <li><a onclick="showPage('cart')">Shopping Cart</a></li>
+                    <li><a onclick="showPage('wishlist')">Wishlist</a></li>
+                    <li><a onclick="showPage('contact')">Returns & Refunds</a></li>
+                    <li><a onclick="showPage('contact')">Shipping Info</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt"></i> Sta. Cruz, Davao Del Sur, Philippines</li>
+                    <li><i class="fas fa-phone"></i> +63 917 123 4567</li>
+                    <li><i class="fas fa-envelope"></i> farmtochilldelights@gmail.com</li>
+                    <li><i class="fas fa-clock"></i> Mon-Sat: 8:00 AM - 6:00 PM</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Farm to Chill Delights. All rights reserved. | <a href="#" style="color: #9ca3af;">Privacy Policy</a> | <a href="#" style="color: #9ca3af;">Terms of Service</a></p>
+        </div>
+    </footer>
+    
+    <!-- Chat Button -->
+    <button id="helpBtn" style="position: fixed; bottom: 2rem; right: 2rem; width: 60px; height: 60px; background: var(--accent-orange); color: white; border: none; border-radius: 50%; font-size: 1.5rem; cursor: pointer; box-shadow: 0 4px 12px rgba(0,0,0,0.2); z-index: 40;" onclick="alert('Live Chat: Our support team is available Mon-Sat, 8:00 AM - 6:00 PM. We respond within 24 hours. Email: farmtochilldelights@gmail.com')" aria-label="Live Chat Help">
+        <i class="fas fa-comments"></i>
+    </button>
+    
+    <script>
+        const products = [
+            {id: 1, name: "CDO Burger", category: "Burgers", price: 65, weight: "228g", image: "cdo burger.png", featured: true},
+            {id: 2, name: "CDO Chicken Barbeque", category: "Chicken", price: 80, weight: "450g", image: "cdo chicken barbeque.jpg", featured: false},
+            {id: 3, name: "Chicken Breast", category: "Chicken", price: 200, weight: "per kilo", image: "chicken breast.jpeg", featured: false},
+            {id: 4, name: "Chicken Feet", category: "Chicken", price: 120, weight: "per kilo", image: "chicken feet.jpeg", featured: false},
+            {id: 5, name: "Chicken Legs", category: "Chicken", price: 200, weight: "per kilo", image: "chicken legs.jpeg", featured: false},
+            {id: 6, name: "Chicken Thighs", category: "Chicken", price: 200, weight: "per kilo", image: "chicken thighs.jpeg", featured: false},
+            {id: 7, name: "Chicken Wings", category: "Chicken", price: 200, weight: "per kilo", image: "chicken wings.jpeg", featured: false},
+            {id: 8, name: "Double Smoked Bacon", category: "Bacon", price: 250, weight: "340g", image: "double smoked bacon.jpeg", featured: true},
+            {id: 9, name: "Footlong", category: "Hotdogs", price: 90, weight: "10 pcs", image: "footlong.jpg", featured: false},
+            {id: 10, name: "Hash Browns", category: "Frozen Foods", price: 65, weight: "500g", image: "hash browns.jpeg", featured: false},
+            {id: 11, name: "Holiday Quekiam", category: "Frozen Foods", price: 55, weight: "220g", image: "holiday quekiam.png", featured: false},
+            {id: 12, name: "Longaniza", category: "Sausages", price: 150, weight: "430g", image: "longaniza.jpeg", featured: false},
+            {id: 13, name: "Mozzarella Sticks", category: "Frozen Foods", price: 80, weight: "12g", image: "mozarrela sticks.jpeg", featured: false},
+            {id: 14, name: "Onion Rings", category: "Frozen Foods", price: 70, weight: "220g", image: "onion rings.jpeg", featured: false},
+            {id: 15, name: "Pork Belly", category: "Pork", price: 280, weight: "per kilo", image: "pork belly.jpeg", featured: true},
+            {id: 16, name: "Pork Pata", category: "Pork", price: 250, weight: "per kilo", image: "pork pata.jpeg", featured: false},
+            {id: 17, name: "Pork Ribs", category: "Pork", price: 260, weight: "per kilo", image: "pork ribs.jpeg", featured: false},
+            {id: 18, name: "CDO Pork Tocino", category: "Pork", price: 65, weight: "225g", image: "cdo pork tocino.jpeg", featured: false},
+            {id: 19, name: "Purefoods Beef Tapa", category: "Frozen Foods", price: 70, weight: "220g", image: "purefoods beef tapa.jpeg", featured: false},
+            {id: 20, name: "Purefoods Embutido", category: "Frozen Foods", price: 60, weight: "250g", image: "purefoods embutido.jpeg", featured: false},
+            {id: 21, name: "Seasoned French Fries", category: "Frozen Foods", price: 110, weight: "907g", image: "seasoned french price.jpeg", featured: false},
+            {id: 22, name: "Spooky Nuggets", category: "Frozen Foods", price: 55, weight: "155g", image: "spooky nuggets.jpeg", featured: false},
+            {id: 23, name: "Sweet Ham", category: "Frozen Foods", price: 55, weight: "250g", image: "sweet ham.jpg", featured: false},
+            {id: 24, name: "Tender Juicy Hotdog Chicken", category: "Hotdogs", price: 230, weight: "per kilo", image: "tender juicy hotdog chicken.jpeg", featured: false},
+            {id: 25, name: "Tender Juicy Hotdog", category: "Hotdogs", price: 220, weight: "per kilo", image: "tender juicy hotdog.jpeg", featured: true},
+            {id: 26, name: "Virginia French Fries", category: "Frozen Foods", price: 130, weight: "per kilo", image: "virginia french fries.jpg", featured: false},
+            {id: 27, name: "Virginia Hotdog", category: "Hotdogs", price: 235, weight: "per kilo", image: "virginia hotdog.jpg", featured: false},
+            {id: 28, name: "Virginia Hungarian Sausage", category: "Sausages", price: 440, weight: "860g", image: "virginia hungarian sausage.jpg", featured: false},
+            {id: 29, name: "Whole Chicken", category: "Chicken", price: 200, weight: "per kilo", image: "whole chicken.jpeg", featured: false},
+            {id: 30, name: "Holiday Siomai", category: "Frozen Foods", price: 50, weight: "240g", image: "holiday siomai.png", featured: false}
+        ];
+        
+        let cart = [];
+        let wishlist = [];
+        let currentProduct = null;
+        
+        function showPage(pageName) {
+            document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+            document.getElementById('page-' + pageName).classList.add('active');
+            document.querySelectorAll('.nav-menu a').forEach(a => a.classList.remove('active'));
+            const navLink = document.getElementById('nav-' + pageName);
+            if (navLink) navLink.classList.add('active');
+            window.scrollTo({top: 0, behavior: 'smooth'});
+            if (pageName === 'shop') renderAllProducts();
+            if (pageName === 'cart') renderCart();
+            if (pageName === 'wishlist') renderWishlist();
+            if (pageName === 'checkout') renderCheckout();
+        }
+        
+        function renderFeaturedProducts() {
+            const container = document.getElementById('featuredProducts');
+            container.innerHTML = '';
+            products.filter(p => p.featured).forEach(product => {
+                container.innerHTML += `
+                    <article class="product-card" onclick="viewProduct(${product.id})">
+                        <img src="${product.image}" alt="${product.name}" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1546554137-f86b9593a222?w=400&h=200&fit=crop'">
+                        <div class="product-info">
+                            <span class="product-category">${product.category}</span>
+                            <h3 class="product-name">${product.name}</h3>
+                            <div class="product-price">₱${product.price.toFixed(2)}</div>
+                            <div class="product-weight">${product.weight}</div>
+                            <div class="product-actions" onclick="event.stopPropagation()">
+                                <button class="btn btn-primary btn-sm" onclick="addToCart(${product.id})">
+                                    <i class="fas fa-cart-plus"></i> Add to Cart
+                                </button>
+                                <button class="btn btn-outline btn-sm" onclick="addToWishlist(${product.id})">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                `;
+            });
+        }
+        
+        function renderAllProducts() {
+            const container = document.getElementById('allProducts');
+            container.innerHTML = '';
+            let filtered = [...products];
+            const category = document.getElementById('categoryFilter').value;
+            const sortBy = document.getElementById('sortBy').value;
+            const priceFilter = document.getElementById('priceFilter').value;
+            
+            if (category !== 'all') filtered = filtered.filter(p => p.category === category);
+            if (priceFilter === '0-100') filtered = filtered.filter(p => p.price <= 100);
+            else if (priceFilter === '100-200') filtered = filtered.filter(p => p.price > 100 && p.price <= 200);
+            else if (priceFilter === '200-300') filtered = filtered.filter(p => p.price > 200 && p.price <= 300);
+            else if (priceFilter === '300+') filtered = filtered.filter(p => p.price > 300);
+            
+            if (sortBy === 'price-low') filtered.sort((a,b) => a.price - b.price);
+            else if (sortBy === 'price-high') filtered.sort((a,b) => b.price - a.price);
+            else if (sortBy === 'name') filtered.sort((a,b) => a.name.localeCompare(b.name));
+            
+            filtered.forEach(product => {
+                container.innerHTML += `
+                    <article class="product-card" onclick="viewProduct(${product.id})">
+                        <img src="${product.image}" alt="${product.name}" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1546554137-f86b9593a222?w=400&h=200&fit=crop'">
+                        <div class="product-info">
+                            <span class="product-category">${product.category}</span>
+                            <h3 class="product-name">${product.name}</h3>
+                            <div class="product-price">₱${product.price.toFixed(2)}</div>
+                            <div class="product-weight">${product.weight}</div>
+                            <div class="product-actions" onclick="event.stopPropagation()">
+                                <button class="btn btn-primary btn-sm" onclick="addToCart(${product.id})">
+                                    <i class="fas fa-cart-plus"></i> Add to Cart
+                                </button>
+                                <button class="btn btn-outline btn-sm" onclick="addToWishlist(${product.id})">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                `;
+            });
+        }
+        
+        function filterProducts() { renderAllProducts(); }
+        
+        function viewProduct(id) {
+            currentProduct = products.find(p => p.id === id);
+            const container = document.getElementById('productDetailContent');
+            container.innerHTML = `
+                <div class="product-gallery">
+                    <img src="${currentProduct.image}" alt="${currentProduct.name}" onerror="this.src='https://images.unsplash.com/photo-1546554137-f86b9593a222?w=600&h=400&fit=crop'">
+                </div>
+                <div class="product-detail-info">
+                    <span class="product-category">${currentProduct.category}</span>
+                    <h1>${currentProduct.name}</h1>
+                    <div class="product-detail-price">₱${currentProduct.price.toFixed(2)}</div>
+                    <p style="color: var(--light-text); margin-bottom: 1rem;">Weight/Size: ${currentProduct.weight}</p>
+                    <p style="margin-bottom: 1.5rem;">Premium quality frozen product. Perfect for family meals and special occasions. Stored frozen for maximum freshness.</p>
+                    <div class="quantity-selector">
+                        <span>Quantity:</span>
+                        <button class="qty-btn" onclick="changeQty(-1)">-</button>
+                        <input type="text" value="1" class="qty-input" id="detailQty" readonly>
+                        <button class="qty-btn" onclick="changeQty(1)">+</button>
+                    </div>
+                    <div style="display: flex; gap: 0.75rem; margin-top: 1.5rem;">
+                        <button class="btn btn-primary" style="flex: 1; justify-content: center; padding: 0.75rem;" onclick="addToCartFromDetail()">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </button>
+                        <button class="btn btn-outline" style="padding: 0.75rem;" onclick="addToWishlistFromDetail()">
+                            <i class="far fa-heart"></i> Add to Wishlist
+                        </button>
+                    </div>
+                    <div style="margin-top: 1.5rem; padding: 1rem; background: var(--warm-cream); border-radius: 8px;">
+                        <p style="margin-bottom: 0.5rem;"><i class="fas fa-truck" style="color: var(--primary-green);"></i> <strong>Fast Delivery</strong> Available</p>
+                        <p style="margin-bottom: 0.5rem;"><i class="fas fa-shield-alt" style="color: var(--primary-green);"></i> <strong>Secure Payment</strong></p>
+                        <p><i class="fas fa-undo-alt" style="color: var(--primary-green);"></i> <strong>Easy Returns</strong></p>
+                    </div>
+                </div>
+            `;
+            showPage('product-detail');
+        }
+        
+        let detailQty = 1;
+        function changeQty(delta) {
+            detailQty += delta;
+            if (detailQty < 1) detailQty = 1;
+            document.getElementById('detailQty').value = detailQty;
+        }
+        
+        function addToCartFromDetail() {
+            for (let i = 0; i < detailQty; i++) {
+                cart.push({...currentProduct, cartId: Date.now() + i});
+            }
+            updateCartBadge();
+            alert(`${detailQty} x ${currentProduct.name} added to cart!`);
+            detailQty = 1;
+            document.getElementById('detailQty').value = 1;
+        }
+        
+        function addToWishlistFromDetail() {
+            if (!wishlist.find(w => w.id === currentProduct.id)) {
+                wishlist.push({...currentProduct});
+                updateWishlistBadge();
+                alert(`${currentProduct.name} added to wishlist!`);
+            } else {
+                alert('Already in wishlist!');
+            }
+        }
+        
+        function addToCart(id) {
+            const product = products.find(p => p.id === id);
+            cart.push({...product, cartId: Date.now()});
+            updateCartBadge();
+            alert(`${product.name} added to cart!`);
+        }
+        
+        function addToWishlist(id) {
+            const product = products.find(p => p.id === id);
+            if (!wishlist.find(w => w.id === id)) {
+                wishlist.push({...product});
+                updateWishlistBadge();
+                alert(`${product.name} added to wishlist!`);
+            } else {
+                alert('Already in wishlist!');
+            }
+        }
+        
+        function updateCartBadge() {
+            document.getElementById('cartBadge').textContent = cart.length;
+        }
+        
+        function updateWishlistBadge() {
+            document.getElementById('wishlistBadge').textContent = wishlist.length;
+        }
+        
+        function renderCart() {
+            const container = document.getElementById('cartContent');
+            if (cart.length === 0) {
+                container.innerHTML = `
+                    <div style="text-align: center; padding: 3rem;">
+                        <i class="fas fa-shopping-cart" style="font-size: 4rem; color: var(--border-color); margin-bottom: 1rem;"></i>
+                        <h2 style="color: var(--light-text); margin-bottom: 1rem;">Your cart is empty</h2>
+                        <button class="btn btn-primary" onclick="showPage('shop')">Start Shopping</button>
+                    </div>
+                `;
+                return;
+            }
+            let html = `
+                <table class="cart-table">
+                    <thead>
+                        <tr>
+                            <th>Product</th>
+                            <th>Price</th>
+                            <th>Quantity</th>
+                            <th>Subtotal</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+            `;
+            let total = 0;
+            cart.forEach((item, idx) => {
+                const subtotal = item.price;
+                total += subtotal;
+                html += `
+                    <tr>
+                        <td>
+                            <div class="cart-item">
+                                <img src="${item.image}" alt="${item.name}" onerror="this.src='https://images.unsplash.com/photo-1546554137-f86b9593a222?w=80&h=80&fit=crop'">
+                                <div>
+                                    <div style="font-weight: 600;">${item.name}</div>
+                                    <div style="color: var(--light-text); font-size: 0.875rem;">${item.weight}</div>
+                                </div>
+                            </div>
+                        </td>
+                        <td>₱${item.price.toFixed(2)}</td>
+                        <td>1</td>
+                        <td>₱${subtotal.toFixed(2)}</td>
+                        <td><button class="btn btn-sm btn-danger" onclick="removeFromCart(${idx})"><i class="fas fa-trash"></i> Remove</button></td>
+                    </tr>
+                `;
+            });
+            html += `
+                    </tbody>
+                </table>
+                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+                    <button class="btn btn-outline" onclick="showPage('shop')"><i class="fas fa-arrow-left"></i> Continue Shopping</button>
+                    <div style="text-align: right;">
+                        <div style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem;">Total: ₱${total.toFixed(2)}</div>
+                        <button class="btn btn-primary" style="padding: 0.75rem 2rem;" onclick="proceedToCheckout()"><i class="fas fa-credit-card"></i> Proceed to Checkout</button>
+                    </div>
+                </div>
+            `;
+            container.innerHTML = html;
+        }
+        
+        function removeFromCart(idx) {
+            cart.splice(idx, 1);
+            updateCartBadge();
+            renderCart();
+        }
+        
+        function proceedToCheckout() {
+            if (cart.length === 0) {
+                alert('Your cart is empty!');
+                return;
+            }
+            showPage('checkout');
+        }
+        
+        function renderCheckout() {
+            const itemsDiv = document.getElementById('checkoutItems');
+            const subtotalDiv = document.getElementById('checkoutSubtotal');
+            const totalDiv = document.getElementById('checkoutTotal');
+            itemsDiv.innerHTML = '';
+            let subtotal = 0;
+            cart.forEach(item => {
+                subtotal += item.price;
+                itemsDiv.innerHTML += `
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem; font-size: 0.9rem;">
+                        <span>${item.name} x1</span>
+                        <span>₱${item.price.toFixed(2)}</span>
+                    </div>
+                `;
+            });
+            subtotalDiv.textContent = '₱' + subtotal.toFixed(2);
+            totalDiv.textContent = '₱' + (subtotal + 100).toFixed(2);
+        }
+        
+        function placeOrder() {
+            const email = document.getElementById('checkoutEmail').value;
+            const phone = document.getElementById('checkoutPhone').value;
+            const fname = document.getElementById('shipFirstName').value;
+            const lname = document.getElementById('shipLastName').value;
+            const addr = document.getElementById('shipAddress1').value;
+            const city = document.getElementById('shipCity').value;
+            const prov = document.getElementById('shipProvince').value;
+            const postal = document.getElementById('shipPostal').value;
+            
+            if (!email || !phone || !fname || !lname || !addr || !city || !prov || !postal) {
+                alert('Please fill in all required fields!');
+                return;
+            }
+            
+            const orderNum = 'ORD-' + Math.floor(Math.random() * 10000).toString().padStart(4, '0');
+            document.getElementById('orderNumber').textContent = orderNum;
+            cart = [];
+            updateCartBadge();
+            showPage('order-confirmation');
+        }
+        
+        function renderWishlist() {
+            const container = document.getElementById('wishlistItems');
+            const emptyMsg = document.getElementById('emptyWishlist');
+            container.innerHTML = '';
+            if (wishlist.length === 0) {
+                emptyMsg.style.display = 'block';
+                return;
+            }
+            emptyMsg.style.display = 'none';
+            wishlist.forEach(product => {
+                container.innerHTML += `
+                    <article class="product-card">
+                        <img src="${product.image}" alt="${product.name}" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1546554137-f86b9593a222?w=400&h=200&fit=crop'">
+                        <div class="product-info">
+                            <span class="product-category">${product.category}</span>
+                            <h3 class="product-name">${product.name}</h3>
+                            <div class="product-price">₱${product.price.toFixed(2)}</div>
+                            <div class="product-weight">${product.weight}</div>
+                            <div class="product-actions">
+                                <button class="btn btn-primary btn-sm" style="flex: 1;" onclick="addToCart(${product.id}); removeFromWishlist(${product.id})">
+                                    <i class="fas fa-cart-plus"></i> Add to Cart
+                                </button>
+                                <button class="btn btn-danger btn-sm" onclick="removeFromWishlist(${product.id})">
+                                    <i class="fas fa-trash"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                `;
+            });
+        }
+        
+        function removeFromWishlist(id) {
+            wishlist = wishlist.filter(w => w.id !== id);
+            updateWishlistBadge();
+            renderWishlist();
+        }
+        
+        function toggleFaq(el) {
+            const item = el.parentElement;
+            item.classList.toggle('active');
+        }
+        
+        function showAdminTab(tab) {
+            ['dashboard', 'products', 'inventory', 'orders', 'customers', 'reports', 'staff'].forEach(t => {
+                document.getElementById('admin-content-' + t).style.display = 'none';
+                document.getElementById('admin-tab-' + t).classList.remove('active');
+            });
+            document.getElementById('admin-content-' + tab).style.display = 'block';
+            document.getElementById('admin-tab-' + tab).classList.add('active');
+        }
+        
+        function handleLoginForm(e) {
+            e.preventDefault();
+            alert('Login successful! Welcome back.');
+            showPage('home');
+        }
+        
+        function handleSignupForm(e) {
+            e.preventDefault();
+            alert('Account created successfully! Welcome to Farm to Chill Delights.');
+            showPage('home');
+        }
+        
+        function sendMessage(e) {
+            e.preventDefault();
+            alert('Message sent! We will get back to you within 24 hours.');
+            e.target.reset();
+        }
+        
+        function subscribeNewsletter(e) {
+            e.preventDefault();
+            alert('Thank you for subscribing to our newsletter!');
+            e.target.reset();
+        }
+        
+        function searchProducts() {
+            alert('Search functionality - Please use the Shop page filters.');
+            showPage('shop');
+        }
+        
+        function toggleMobileMenu() {
+            alert('Mobile menu - Use the navigation above or browse our Shop page.');
+        }
+        
+        window.onload = function() {
+            renderFeaturedProducts();
+            updateCartBadge();
+            updateWishlistBadge();
+        };
+    </script>
+</body>
+</html>

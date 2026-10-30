@@ -1,0 +1,82 @@
+Build a complete system for Hotel Room Management and Reservation System named
+"GRANDEUR GARDEN" that demonstrates the implementation of the BUBBLE SORT
+algorithm. Put everything (HTML, CSS, and JavaScript) in ONE single file
+named "index.html", saved in my project folder.
+
+BRANDING
+- System name: GRANDEUR GARDEN
+- Use the logo image that is already in my folder (logo.png) through an
+  <img src="logo.png"> tag with a relative path. Show it in the header
+  and on the main menu.
+- Use an elegant hotel theme (deep green and gold), with a clean,
+  responsive layout.
+
+FRONT DESK ASSISTANT
+- Show "Front Desk Assistant: [Name]" in the header.
+- Let the user set or edit the assistant's name from the main menu.
+- Record the assistant's name on every reservation, check-in, or
+  check-out so it appears in the search results.
+
+ROOM DATA FIELDS
+- Room Number
+- Room Type (Single, Double, Deluxe, Suite)
+- Room Price
+- Status (Available, Reserved, Occupied)
+- Guest Name (empty when the room is Available)
+
+MAIN MENU (navigation buttons or cards)
+1. Add Room
+2. Display Rooms
+3. Sort Rooms
+4. Search Guest / Room
+5. Reserve / Check-out Room
+
+FEATURES
+1. ADD ROOM
+   - Form with all five fields.
+   - Validate that the Room Number is unique, the price is a positive
+     number, and Guest Name is required only if the status is Reserved
+     or Occupied.
+
+2. DISPLAY ROOMS
+   - Table showing all fields, color-coded status badges, and the total
+     number of rooms.
+
+3. SORT ROOMS (manual Bubble Sort only, do NOT use Array.sort())
+   - Sort by Room Number (ascending / descending)
+   - Sort by Room Price (ascending / descending)
+   - Sort by Room Type (alphabetical)
+   - Use one reusable function: bubbleSort(array, key, order), with
+     nested loops and a "swapped" flag for early exit.
+   - Display the number of passes and swaps after each sort, and
+     optionally animate or highlight the compared elements step by step.
+
+4. SEARCH GUEST / ROOM
+   - One search box that matches Guest Name, Room Number, Room Type,
+     Price, or Status.
+   - Show every detail of each matching record (room number, type,
+     price, status, guest name, and the front desk assistant who
+     handled it).
+   - Show a "No records found" message when nothing matches.
+
+5. RESERVE / CHECK-OUT
+   - Reserve an available room by entering the guest name.
+   - Check out a guest to reset the room to Available and clear the
+     guest name.
+
+6. SAMPLE DATA
+   - Preload at least 8 rooms of mixed types, prices, and statuses so
+     the system works on first open.
+
+7. DATA STORAGE
+   - Save all data to localStorage so it persists after a refresh.
+
+CODE REQUIREMENTS
+- Clean, well-commented code that explains how the bubble sort works.
+- Store rooms in an array of objects.
+- Add a note on time complexity: O(n²) worst/average case and O(n) best
+  case when using the swapped flag.
+
+OUTPUT
+- Provide the complete code in one index.html file, ready to open in a
+  browser, loading the logo from the same folder.

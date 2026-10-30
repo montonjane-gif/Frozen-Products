@@ -1,0 +1,110 @@
+
+Role: You are a senior full-stack web developer and UX designer. Build a complete, production-ready website for a business that sells products online.
+
+Business details
+
+Business name: Farm and Chill Delights
+
+Products sold: use the picture in the folder
+cdo burger.png - Php 65.00/ 228g
+cdo chicken barbeque.jpg - Php 80.00/ 450g
+chicken breast.jpeg - Php 200.00/kilo
+chicken feet.jpeg - Php 120.00/ kilo
+chicken legs.jpeg  - Php 200.00/kilo
+chicken thighs.jpeg  - Php 200.00/kilo
+chicken wings.jpeg  - Php 200.00/kilo
+double smoked bacon.jpeg  - Php 250.00/ 340g
+footlong - Php 90.00/ 10 pcs
+hash browns - Php 65.00/ 500g
+holiday quekiam - Php 55.00/ 220g
+longaniza - Php 150.00/ 430g
+mozarrela sticks - Php 80.00/ 12g
+onion rings - Php 70.00/ 220g
+pork belly - Php 280.00/kilo
+pork pata - Php 250.00/kilo
+pork ribs - Php 260.00/kilo
+cdo pork tocino.jpeg - Php 65.00/Php225g
+purefoods beef tapa - Php 70.00/220g
+purefoods embutido - Php 60.00/ 250g
+seasoned french price - Php 110.00/907g
+spooky nuggets - Php 55.00/ 155g
+sweet ham - Php 55.00/ 250g
+tender juicy hotdog chicken - Php 230.00/kilo
+tender juicy hotdog - Php 220.00/kilo
+virginia french fries - Php 130.00/kilo
+virginia hotdog - Php 235.00/kilo
+virginia hungarian sausage - Php 440.00/860g
+whole chicken - Php 200.00/kilo
+holiday siomai - Php 50.00/ 240g
+
+
+
+
+Target customers: families, students, local shoppers
+Brand style: colors, logo, tone: friendly / modern / premium
+Currency and payment methods: PHP; credit/debit card, GCash, Maya, bank transfer, cash on delivery
+
+Required pages
+
+Landing page: A strong first impression with a hero banner, a clear call-to-action (“Shop Now”), featured products, best sellers, customer testimonials, benefits (fast delivery, secure payment, easy returns), and a newsletter sign-up.
+Home page: Product categories, search bar, new arrivals, promotions, and quick links to the cart and account.
+About Us: The business story, mission and values, team photos, and why customers should trust the brand.
+Contact page: A contact form, email, phone, business address with embedded map, business hours, social media links, and an FAQ section.
+Log-in / Sign-up: Register with email or phone, log in, “forgot password” reset, and an optional “continue as guest” checkout.
+Log-out: Secure log-out from every page, ending the session and returning the user to the home page with a confirmation message.
+
+Online shopping features
+
+Product listing pages with filters (category, price, size, color, availability) and sorting
+Product detail pages with multiple photos, description, price, stock status, and reviews
+Shopping cart (add, remove, change quantity, save for later)
+Simple checkout: guest checkout option, saved addresses, shipping options, promo codes
+Multiple payment options with a secure payment gateway
+Order confirmation by email/SMS, order tracking, order history, and easy returns/refunds
+Wishlist and “back in stock” notifications
+
+Inventory management (admin side)
+
+Secure admin dashboard, separate from the customer login
+Add, edit, and delete products, with images, prices, SKUs, categories, and variants
+Real-time stock tracking that updates automatically on every purchase, return, or cancellation
+Low-stock alerts and an automatic “Out of Stock” label so customers are never sold unavailable items
+Order management (new, processing, shipped, delivered, cancelled)
+Reports: sales, best sellers, stock levels, and customer data
+Staff roles and permissions (owner, manager, inventory staff)
+
+“No customer left behind” requirements
+
+Mobile-first, responsive design that works on phones, tablets, and desktops
+Fast loading, including on slow internet connections
+Accessible design (WCAG 2.1 AA): readable fonts, strong color contrast, keyboard navigation, alt text, screen-reader support
+Simple language, with optional multi-language support: [languages]
+Guest checkout so no one is forced to create an account
+Clear error messages and helpful guidance at every step
+Live chat or a help button, plus response to inquiries within [24 hours]
+Order updates by email/SMS, and proactive notices for delays or stock issues
+Easy returns policy and visible customer support on every page
+
+Security and quality
+
+HTTPS/SSL, encrypted passwords, protection against common attacks (SQL injection, XSS, CSRF)
+Secure payment processing, data privacy policy, and terms of service
+SEO-friendly structure (meta tags, clean URLs, sitemap)
+Clean, well-commented, maintainable code
+
+Technical preferences
+
+Frontend: React / Next.js / HTML-CSS-JS / WordPress + WooCommerce / Shopify
+Backend: Node.js 
+Database: MySQL
+
+
+Deliverables
+
+Site map and page wireframes
+Complete source code for all pages and the admin dashboard
+Database structure
+Setup and deployment instructions
+A short guide on how to manage inventory and process orders
+
+Build this step by step. Start with the site map and database design, then confirm the plan before writing the code.
